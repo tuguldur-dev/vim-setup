@@ -62,7 +62,7 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
 mv ~/.config/nvim ~/.config/nvim.backup
 
 # Clone this repository
-git clone <your-repo-url> ~/.config/nvim
+git clone https://github.com/tuguldur-dev/vim-setup  ~/.config/nvim
 
 # Or manually copy files
 mkdir -p ~/.config/nvim
